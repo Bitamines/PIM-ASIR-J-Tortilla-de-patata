@@ -6,7 +6,12 @@ problema --> necesidad --> requisitos --> alternativas --> solucion.
 
 1. Problema:
 - Riesgo crítico de pérdida de datos e interrupción del servicio: El servidor físico es antiguo y carece de redundancia
-- Estrategia de copia de seguridad ineficiente e insegura: Realizar copias en un USB conectado no garantiza la integridad,
+- Estrategia de copia de seguridad ineficiente e insegura: Realizar copias en un USB conectado no garantiza la integridad
+- Vulnerabilidades y brechas de seguridad en el acceso remoto
+- Falta de visibilidad y gestión de activos
+- La ausencia de monitorización centralizada impide la detección temprana de incidencias, caídas de red o intrusiones
+- Inseguridad e inestabilidad en las comunicaciones
+
 Sistemas|
 Red|
 Seguridad|
