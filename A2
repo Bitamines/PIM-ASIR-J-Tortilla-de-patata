@@ -1,7 +1,7 @@
 Areas|Problema/Necesidad|Prioridad|Justificación
-Sistemas|
-Red|
-Seguridad|
-Continuidad|
-Administración/soporte|
-Documentación|
+Sistemas|Equipos y servidores desactualizados o sin mantenimiento|Alta|Las vulnerabilidades del software pueden ser aprovechadas para instalar malware o acceder a la información empresarial.
+Red|Falta de segmentación de la red y controles de acceso|Alta|Un atacante que ingrese a una parte de la red podría desplazarse fácilmente hacia otros sistemas críticos.
+Seguridad|Contraseñas débiles y ausencia de autenticación multifactor|Alta|Facilita el acceso no autorizado a cuentas, aplicaciones y datos sensibles.
+Continuidad|No contar con copias de seguridad ni un plan de recuperación|Alta|Un ransomware, una falla eléctrica o un desastre podría provocar pérdida prolongada de información y operaciones.
+Administración/soporte|Permisos excesivos y falta de monitoreo de usuarios|Media|Los empleados podrían acceder, modificar o eliminar información que no necesitan para realizar su trabajo.
+Documentación|Políticas de seguridad y procedimientos de respuesta inexistentes|Media|Sin instrucciones claras, la empresa puede reaccionar tarde o de forma incorrecta ante incidentes de seguridad.
