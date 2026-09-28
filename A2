@@ -13,3 +13,22 @@ Seguridad|
 Continuidad|
 Administración/soporte|
 Documentación|
+
+Caso A2:
+
+situacion inicial:
+    Empresa de 35 personas y dos sedes. 
+    • Servidor físico antiguo sin redundancia
+    • Copias en un USB conectado
+    • Acceso remoto con herramientas distintas
+    • Sin inventario actualizado
+    • Sin monitorización centralizada
+    • Conexiones entre sedes antiguas y poco
+    documentadas
+
+Objetivo:
+    La dirección NO pide todavía una solución concreta.
+    Quiere saber:
+    • Qué problemas existen
+    • Qué debe priorizarse
+    • Qué proyecto técnico tendría sentido plantear
