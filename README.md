@@ -2,25 +2,13 @@
 Projecto de trabajo del grupo: Tortilla de patatas.
 
 Nombre del grupo: Tortilla de patata
-
-
-
-Integrantes del grupo:
-	
+Integrantes del grupo:	
 	-José Miguel P: Arquitectura y sistemas
 	-Jeshua Vary P:Redes y servicios 
 	-Pamela : Documentacion, calidad u trazabilidad
 	-Luis: Coordinacion  y planificacion
-
-
-Posibles ideas:
-
-	-Automatizacion de sistemas
-	-Infraestructura segura para una empresa (X)
-	-platafirna de virtualizacion con proxmox
-
-
-
+Idea:
+	-Infraestructura segura para una empresa.
 H1:
 
 	-El cliente al que se dirije es alguna empresa que necesite mas seguridad en cuanto
