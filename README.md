@@ -1,5 +1,7 @@
 # Trabajo-de-PI-ASIR-
-Projecto de trabajo del grupo: Tortilla de patatas.
+Projecto de trabajo del grupo: 
+
+Tortilla de patatas
 
 Nombre del grupo: Tortilla de patata
 Integrantes del grupo:	
