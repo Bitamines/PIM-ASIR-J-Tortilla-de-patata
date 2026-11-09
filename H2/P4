@@ -7,3 +7,12 @@ R05	Seguridad	Seguridad	Alta	Verificar el correcto funcionamiento de cifrado
 R06	Seguridad/Mantenimiento	Monitorizacion	Media	Poder consultar alertas y estado de los dispositivos
 R07	Rendimiento	Alta disponibilidad	Media	Funcionamiento ante cargas previstas
 R08	Mantenimiento	Red de empresa	Media	Mantener los equipos actualizzados.
+
+
+
+Alcande:
+
+  Alcance incluido: Firewall (creacion de firewall seguro para la empresa)
+                    creacion de usuarios separadosa
+                    Creacion de backup
+                    
