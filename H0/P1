@@ -8,22 +8,22 @@ Plantilla 1 · Contrato y organización del equipo
 
 | Miembro | Rol inicial | Responsabilidades principales |
 
-| [José Miguel P.] | [Arquitectura y sistemas] | [] |
-| [Jeshua Vary P.] | [Redes y servicios] | [] |
-| [Pamela] | [Documentacion, calidad u trazabilidad] | [] |
-| [Luis] | [Coordinacion  y planificacion] | [] |
-| [Santiago] | [Guitarrista] | [] |
+| [José Miguel P.] | [Arquitectura y sistemas] | [Diseñar la arquitectura global de la infraestructura; instalar y configurar servidores y sistemas operativos; aplicar el bastionado (hardening) de sistemas; gestionar copias de seguridad y recuperación.] |
+| [Jeshua Vary P.] | [Redes y servicios] | [Diseñar el direccionamiento y la segmentación de red (VLAN, DMZ); configurar firewall, VPN y reglas de acceso; desplegar y mantener servicios (DNS, DHCP, web, correo, etc.); monitorizar el estado de la red.] |
+| [Pamela] | [Documentacion, calidad u trazabilidad] | [Redactar y mantener la documentación técnica; verificar que los entregables cumplen los requisitos; llevar el registro de evidencias y cambios; controlar versiones y trazabilidad de las contribuciones.] |
+| [Luis] | [Coordinacion  y planificacion] | [Planificar hitos y plazos; mantener Trello organizado; convocar y moderar reuniones; hacer seguimiento de tareas y detectar bloqueos; ser el punto de contacto con el profesorado.] |
+| [Santiago] | [Arquitectura y sistemas] | [Diseñar la arquitectura global de la infraestructura; instalar y configurar servidores y sistemas operativos; aplicar el bastionado (hardening) de sistemas; gestionar copias de seguridad y recuperación.] |
 
 ## Normas internas
 
 | Aspecto | Acuerdo del equipo |
 |---|---|
-| Canal de comunicación | [Escribe aquí] |
-| Frecuencia de reuniones | [Escribe aquí] |
-| Reparto y reasignación de tareas | [Escribe aquí] |
-| Revisión de entregables | [Escribe aquí] |
-| Incumplimiento de una tarea | [Escribe aquí] |
-| Desacuerdos o cambios | [Escribe aquí] |
+| Canal de comunicación | [Grupo de WhatsApp/Discord para el día a día y correo electrónico para comunicaciones formales. Trello para el seguimiento de tareas. Respuesta esperada en un máximo de 24 horas.] |
+| Frecuencia de reuniones | [Una reunión semanal de 30-45 minutos (presencial o por videollamada) para revisar avances y planificar la semana. Reuniones extraordinarias si surge un bloqueo importante. Se levanta acta breve de cada reunión.] |
+| Reparto y reasignación de tareas | [Las tareas se reparten según el rol y se registran en Trello con responsable y fecha límite. Si alguien no puede cumplir una tarea, avisa con antelación y el equipo la reasigna en la siguiente reunión (o antes si es urgente).] |
+| Revisión de entregables | [Ningún entregable se da por cerrado sin la revisión de al menos otro miembro. Pamela verifica calidad y trazabilidad antes de la entrega final. Los cambios se registran con control de versiones.] |
+| Incumplimiento de una tarea | [1) Aviso y conversación con el miembro para conocer el motivo. 2) Si se repite, se reasigna la tarea y se deja constancia en el acta. 3) Si persiste, el equipo lo comunica al profesorado con las evidencias de Trello.] |
+| Desacuerdos o cambios | [Se debaten en reunión y se decide por consenso. Si no hay acuerdo, se vota por mayoría simple. Los cambios de rol o de alcance se anotan en este documento con fecha y se comunican a todo el equipo.] |
 
 ## Compromisos mínimos
 
@@ -34,3 +34,8 @@ Plantilla 1 · Contrato y organización del equipo
 - [x] Comunicar incidencias con antelación.
 
 **Firmas o conformidad de los miembros:** [Nombres]
+José Miguel P.
+Jeshua Vary P.
+Pamela.
+Luis.
+Santiago.
