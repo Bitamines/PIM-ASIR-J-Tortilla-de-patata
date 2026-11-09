@@ -1,1 +1,9 @@
-HOLA
+ID	Tipo	Requisito	Prioridad	Criterio de aceptación
+R01	Seguridad	Firewall	Alta	Comprobar que bloquea las conexiones no autorizadas
+R02	Seguridad	Usuarios y permisos	Alta	Cada usuario puede comprobar a recursos autorizados
+R03	Datos	Backup	Alta	Restaurar los datos correctamente
+R04	Seguridad	Segmentacion de red/VLAN	Alta	Diferentes VLAN separadas segun las reglas
+R05	Seguridad	Seguridad	Alta	Verificar el correcto funcionamiento de cifrado
+R06	Seguridad/Mantenimiento	Monitorizacion	Media	Poder consultar alertas y estado de los dispositivos
+R07	Rendimiento	Alta disponibilidad	Media	Funcionamiento ante cargas previstas
+R08	Mantenimiento	Red de empresa	Media	Mantener los equipos actualizzados.
