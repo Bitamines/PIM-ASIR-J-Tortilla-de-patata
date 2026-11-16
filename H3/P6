@@ -1,1 +1,29 @@
+# Plantilla 6. Condicionantes, normativa y riesgos iniciales
 
+| Categoría | Condicionante / obligación | Cómo afecta al proyecto | Acción prevista |
+| --- | --- | --- | --- |
+| Técnico | Red plana, servidor único antiguo y switches que deben ser gestionables | Limita la segmentación en VLAN y el despliegue de servicios | Comprobar los switches y virtualizar los servicios |
+| Seguridad | Proteger datos confidenciales | Condiciona firewall, accesos y backups | Bastionado, mínimos privilegios y cifrado |
+| Protección de datos / legal | Proteger datos personales y financieros de clientes | Obliga a controlar accesos y a tener trazabilidad | Permisos por rol y registro de accesos |
+| PRL | Trabajo en puestos con pantallas y en el rack | Riesgo básico en las intervenciones | Equipos desconectados y rack ordenado |
+| Presupuesto | Presupuesto limitado de pyme | Descarta soluciones comerciales caras | Priorizar software libre |
+| Plazos / recursos humanos | Equipo de 5 personas, un trimestre para diseño y viabilidad | Alcance limitado al diseño y pruebas en laboratorio | Planificar hitos en Trello y repartir por roles |
+| Licencias / servicios | Se necesita IP pública fija y licencias de SO | Sin IP fija, la VPN se complica | Confirmar la IP con la operadora y usar licencias educativas |
+| Otros | Se necesita la colaboración del personal | Resistencia al cambio o retrasos | Migración por fases y guía breve de uso |
+
+## Riesgos iniciales
+
+| ID | Riesgo | Prob. | Impacto | Nivel | Medida preventiva / respuesta |
+| --- | --- | --- | --- | --- | --- |
+| RI1 | Los switches existentes no son gestionables o no soportan VLAN. | Media | Alto | Alto | Comprobar el hardware en la primera fase. Si no son válidos, proponer su sustitución en la estimación de costes o simular las VLAN en laboratorio. |
+| RI2 | Pérdida de datos durante la migración o fallo en las copias (backups corruptos o no restaurables). | Baja | Crítico | Alto | Hacer una copia completa antes de tocar nada. |
+| RI3 | Retrasos por falta de tiempo o sobrecarga del equipo (poca dedicación semanal, tareas bloqueadas). | Alto | Medio | Alto | Reasignar tareas en la reunión semanal. Limitar el alcance a lo esencial. |
+| RI4 | Mala configuración del firewall o la VPN que deje accesos abiertos o corte el servicio. | Media | Alto | Alto | Probar las reglas en laboratorio antes de aplicarlas. Revisión cruzada de cada cambio. Guardar copia de la configuración. |
+
+## Ayudas, recursos externos o posibilidades de financiación identificadas
+
+-Tutoriales y documentación oficial gratuita de las herramientas que usaremos, como pfSense y WireGuard.
+
+-Programas gratuitos, que nos ahorran pagar licencias.
+
+-Ayudas del gobierno para que las pymes mejoren su informática, si la empresa cumple los requisitos.
