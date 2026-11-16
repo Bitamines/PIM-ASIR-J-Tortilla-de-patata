@@ -1,1 +1,31 @@
+Nombre o tipo de organización analizada: 
+Global Services & Consulting, S.L. (Pyme de servicios profesionales).   
+Sector / actividad principal: Consultoría empresarial, asesoría fiscal y legal a otras empresas.
+Productos o servicios que ofrece: Asesoramiento integral, gestión contable, elaboración de informes estratégicos y tramitación de expedientes de clientes.
+Tamaño y características relevantes: Empresa con aproximadamente 28-30 empleados. Cuenta con una oficina central física y un modelo de trabajo híbrido. Maneja datos de carácter personal, fiscal y financiero muy sensibles de terceros.
 
+Área / departamento | Función | Necesidades TIC relacionadas:   
+Dirección y Administración: 
+- Gestión general del negocio y contabilidad interna.
+- Necesitan un control estricto de accesos a la información financiera y confidencial. 
+Departamento de Consultoría: 
+- Análisis de datos y atención a clientes. 
+- Requieren movilidad, herramientas de compartición de archivos seguras y acceso remoto fiable.
+Recepción y Soporte: 
+- Recepción de documentación y atención inicial. 
+- Necesitan un correo corporativo seguro y un sistema de almacenamiento de archivos bien organizado.
+
+Infraestructura o situación tecnológica de partida: 
+Red local con todos los equipos conectados en la misma red sin aislar, un router comercial básico de operadora, 
+Un único servidor físico antiguo sin virtualizar, equipos de oficina sin políticas centralizadas de seguridad y copias de seguridad manuales intermitentes en discos duros externos.
+
+Necesidades más relevantes detectadas: 
+Ausencia de segmentación de red (si un equipo se infecta, afecta a toda la oficina), falta de un directorio centralizado para gestionar usuarios y permisos, 
+vulnerabilidad en el acceso remoto de los teletrabajadores y riesgo alto de pérdida de datos por la mala gestión de los backups
+
+Oportunidades de mejora / digitalización / servicio: 
+Diseñar una red estructurada por VLANs con un cortafuegos perimetral, implementar un servidor centralizado de gestión de identidades, 
+automatizar copias de seguridad robustas (bajo la regla 3-2-1) y establecer accesos mediante VPN segura.
+
+Fuentes o evidencias consultadas: 
+Guías de buenas prácticas en ciberseguridad para pymes (como las del INCIBE), normativas de protección de datos (RGPD)
