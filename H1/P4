@@ -1,1 +1,30 @@
+# PLANTILLA 4 — Identificación y priorización de necesidades
 
+### Tabla de identificación y priorización
+
+| ID | Necesidad detectada | Impacto | Urgencia | Viabilidad inicial | Prioridad |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **N1** | Ausencia de segmentación en la red local (red plana donde todos los equipos se ven). | Alto | Media | Alta | 2 |
+| **N2** | Vulnerabilidad en el acceso remoto de los teletrabajadores sin cifrado estricto ni doble factor. | Alto | Alta | Alta | 1 |
+| **N3** | Copias de seguridad manuales e informales en discos externos propensas a fallos humanos o ransomware. | Crítico | Alta | Alta | 1 |
+| **N4** | Falta de un sistema centralizado de gestión de identidades, usuarios y permisos en los equipos. | Medio | Media | Alta | 3 |
+
+* **Necesidad seleccionada y justificación:** 
+Se seleccionan de manera prioritaria el conjunto de necesidades asociadas a la **protección del dato y el acceso seguro (N2 y N3)**, apoyadas por la **segmentación de red (N1)**.
+Para una empresa de servicios y consultoría (*Global Services & Consulting, S.L.*) que maneja datos financieros y fiscales confidenciales, un fallo en los backups o una intrusión por acceso remoto no seguro compromete la viabilidad legal y económica del negocio.
+
+* **Consecuencias de no actuar:**
+  - Pérdida total o parcial de datos críticos de clientes ante un ataque de *ransomware* o fallo de hardware.
+  - Sanciones graves por incumplimiento de la normativa de protección de datos (RGPD) al no garantizar la confidencialidad e integridad de la información.
+  - Interrupción prolongada de la actividad de la empresa, afectando a la reputación y generando pérdidas económicas directas.
+
+* **Características específicas que deberá cumplir el proyecto:**
+  - Implantación de un esquema de red segmentado mediante VLANs para aislar sistemas críticos y de oficina.
+  - Despliegue de un sistema de copias de seguridad automatizado que cumpla con la regla 3-2-1.
+  - Configuración de un servicio de acceso remoto seguro (VPN) dotado de mecanismos de autenticación robustos.
+  - Centralización de políticas de seguridad y control de usuarios.
+
+* **Criterios iniciales de éxito (¿Cómo sabremos que la propuesta responde a la necesidad?):**
+  - Se realizan pruebas de restauración satisfactorias a partir de las copias de seguridad automatizadas.
+  - Los empleados pueden teletrabajar conectándose a través de la VPN establecida con total seguridad y fluidez.
+  - Se comprueba mediante pruebas de red que los departamentos están debidamente aislados según las VLANs configuradas.
