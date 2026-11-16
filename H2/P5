@@ -1,1 +1,36 @@
+ID	Tipo	             Requisito	              Prioridad	  Criterio de aceptación
+R01	Seguridad	         Firewall	                Alta	      Comprobar que bloquea las conexiones no autorizadas
+R02	Seguridad	         Usuarios y permisos	    Alta	      Cada usuario puede comprobar a recursos autorizados
+R03	Datos	             Backup	                  Alta	      Restaurar los datos correctamente
+R04	Seguridad	         Segmentacion de red/VLAN	Alta	      Diferentes VLAN separadas segun las reglas
+R05	Seguridad	         Seguridad	              Alta	      Verificar el correcto funcionamiento de cifrado
+R06	Seguridad/Mante	   Monitorizacion	          Media	      Poder consultar alertas y estado de los dispositivos
+R07	Rendimiento	       Alta disponibilidad	    Media	      Funcionamiento ante cargas previstas
+R08	Mantenimiento	     Red de empresa	          Media	      Mantener los equipos actualizzados.
 
+
+
+Alcande:
+
+  Alcance incluido: Firewall (creacion de firewall seguro para la empresa)
+                    creacion de usuarios separadosa
+                    Creacion de backup
+                    Actualizacion de los equipos
+                    Monitorizacion del estado de los dispositivos
+                    Seguridad ante grandes cargas imprevistas
+                    Separacion de las VLAN
+
+  No incluido:      Instalacion de sistemas operativos
+                    consultar las alertas
+
+
+
+  Puntos de partida: Sistemas ya instalados
+                     Usuarios ya instalados
+                     red de la empresa y dispositivos
+
+  Dependencisa externas: Sistema de red ya instalado y con los planos de estos
+                         Presupuesto de la empresa
+                         Tiempo para el trabajo
+                         Version de los sistemas operativos
+                    
