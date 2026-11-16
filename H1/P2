@@ -1,29 +1,31 @@
-Título provisional del proyecto:
+# PLANTILLA 2 — Ficha inicial del proyecto
+
+** Título provisional del proyecto **
 Infraestructura segura para una empresa
 
-Organización / cliente / escenario de referencia:
+* Organización / cliente / escenario de referencia:
 Pequeña o mediana empresa (pyme) con unos 25-30 empleados (por ejemplo, una empresa de servicios o consultoría) 
 Trabaja tanto de forma presencial en oficina como en remoto y controla datos confidenciales de clientes y facturación.
 
-Problema o necesidad detectada: ¿Qué situación se quiere mejorar o resolver?
+* Problema o necesidad detectada: ¿Qué situación se quiere mejorar o resolver?
 La empresa ha ido creciendo sin una planificación informática clara. Actualmente tienen una red plana sin segmentar, equipos sin políticas de control centralizadas, 
 copias de seguridad manuales poco fiables y conexiones remotas sin cifrar adecuadamente. 
 Esto expone a la empresa a pérdidas de datos, fallos de servicio o posibles ataques informáticos (como ransomware).
 
-Usuario, departamento o colectivo afectado:
+* Usuario, departamento o colectivo afectado:
 Todos los trabajadores de la empresa (administración, dirección, atención al cliente y personal técnico) que dependen de los equipos y de la red para trabajar a diario, 
 así como los clientes cuyos datos gestiona la empresa.
 
-Propuesta inicial de solución: Sin entrar todavía en el diseño detallado.
+* Propuesta inicial de solución: Sin entrar todavía en el diseño detallado.
 Diseñar y desplegar una infraestructura de red y sistemas bien estructurada y segura. Esto incluye separar la red por departamentos mediante VLANs, poner un cortafuegos perimetral,
 centralizar la gestión de usuarios y permisos, automatizar las copias de seguridad y configurar accesos remotos seguros mediante VPN.
 
-Valor esperado / mejora que aportará:
+* Valor esperado / mejora que aportará:
 Aumentar la seguridad de la información, evitar paradas en el trabajo diario por fallos técnicos o ataques, 
 facilitar la gestión y el mantenimiento de los equipos a los técnicos, y asegurar que la empresa cumple con la normativa básica de protección de datos.
 
-Objetivos iniciales del proyecto: Redactar objetivos concretos y verificables.
-Objetivos iniciales del proyecto:   
+* Objetivos iniciales del proyecto: Redactar objetivos concretos y verificables.
+** Objetivos iniciales del proyecto **   
 1. Segmentar la red local en al menos 3 subredes (administración, empleados e invitados/servidores) para aislar el tráfico crítico.   
 2. Implementar un sistema centralizado de autenticación y gestión de permisos para el 100 % de los usuarios de la empresa.   
 3. Configurar un sistema automatizado de copias de seguridad diarias (regla 3-2-1) con pruebas de restauración verificadas.
