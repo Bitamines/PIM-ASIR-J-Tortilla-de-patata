@@ -10,6 +10,7 @@ Integrantes del grupo:
 	-Jeshua Vary P: Redes y servicios 
 	-Pamela : Documentacion, calidad u trazabilidad
 	-Luis: Coordinacion  y planificacion
+	-Santiago: Redes y servicios
 	
 Idea:
 
