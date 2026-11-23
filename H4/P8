@@ -8,7 +8,7 @@
 ## Análisis de Viabilidad
 
 | Dimensión | Preguntas de análisis | Conclusión / evidencias |
-| :--- | :--- | :--- |
+
 | **Técnica** | ¿Disponemos de tecnologías, conocimientos y compatibilidad suficientes? | **Sí.** El equipo cuenta con los conocimientos para configurar el Firewall (R01), segmentar la red en VLANs (R04) y gestionar usuarios/permisos (R02). Se dispone de acceso a los dispositivos y sistemas operativos ya instalados para aplicar las configuraciones. |
 | **Operativa** | ¿Puede utilizarse, mantenerse y administrarse de forma razonable? | **Sí.** Se ha previsto un sistema de monitorización (R06) para consultar el estado de los dispositivos. Aunque las alertas no se consultarán (fuera de alcance), el sistema permitirá ver el estado general. La red se mantendrá actualizada (R08) y se garantiza la alta disponibilidad (R07). |
 | **Económica** | ¿Los costes son asumibles? ¿Qué partidas dominan el presupuesto? | **Sí, es asumible.** La partida principal es el tiempo de trabajo (Horas/Hombre) para la configuración. No se requiere compra de hardware nuevo ni licencias de software, ya que se parte de sistemas e infraestructura ya instalados. El presupuesto de la empresa cubre los costes operativos. |
@@ -18,7 +18,7 @@
 ## Recursos necesarios
 
 | Recurso | Cantidad | Coste estimado | Observaciones |
-| :--- | :--- | :--- | :--- |
+
 | **Hardware** | 0 | 0 € | Se utilizan los equipos y dispositivos ya instalados en la empresa (punto de partida). |
 | **Software / licencias** | 1 | 0 € | Herramientas de gestión de red y monitorización (R06) ya disponibles o de código abierto. |
 | **Servicios / cloud** | 0 | 0 € | No se requiere cloud externo; la red es local/empresarial. |
