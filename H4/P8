@@ -1,1 +1,41 @@
+# PLANTILLA 8: Estudio básico de viabilidad
 
+## Cabecera
+- **Resultado de aprendizaje:** RA2
+- **CEVA relacionados:** RA2.a, b, e, f, g, i
+- **Uso principal:** Comprobar si la solución propuesta es técnica, económica y organizativamente viable.
+
+## Análisis de Viabilidad
+
+| Dimensión | Preguntas de análisis | Conclusión / evidencias |
+| :--- | :--- | :--- |
+| **Técnica** | ¿Disponemos de tecnologías, conocimientos y compatibilidad suficientes? | **Sí.** El equipo cuenta con los conocimientos para configurar el Firewall (R01), segmentar la red en VLANs (R04) y gestionar usuarios/permisos (R02). Se dispone de acceso a los dispositivos y sistemas operativos ya instalados para aplicar las configuraciones. |
+| **Operativa** | ¿Puede utilizarse, mantenerse y administrarse de forma razonable? | **Sí.** Se ha previsto un sistema de monitorización (R06) para consultar el estado de los dispositivos. Aunque las alertas no se consultarán (fuera de alcance), el sistema permitirá ver el estado general. La red se mantendrá actualizada (R08) y se garantiza la alta disponibilidad (R07). |
+| **Económica** | ¿Los costes son asumibles? ¿Qué partidas dominan el presupuesto? | **Sí, es asumible.** La partida principal es el tiempo de trabajo (Horas/Hombre) para la configuración. No se requiere compra de hardware nuevo ni licencias de software, ya que se parte de sistemas e infraestructura ya instalados. El presupuesto de la empresa cubre los costes operativos. |
+| **Temporal** | ¿Es posible ejecutar las fases dentro del marco previsto? | **Sí.** Las tareas de configuración (Firewall, VLANs, Backups) son realizables en el tiempo asignado, siempre que se respeten las dependencias externas (planos de red y versiones de SO). La instalación de SO queda fuera del alcance, lo que agiliza el proceso. |
+| **Seguridad / legal** | ¿Existen restricciones que impidan o condicionen la solución? | **No hay impedimentos.** Al contrario, el proyecto se centra en la seguridad (R01, R02, R04, R05). Se debe garantizar el cumplimiento de las políticas de la empresa y la protección de datos mediante cifrado (R05) y backups (R03). No se manejan datos personales de terceros fuera de la organización. |
+
+## Recursos necesarios
+
+| Recurso | Cantidad | Coste estimado | Observaciones |
+| :--- | :--- | :--- | :--- |
+| **Hardware** | 0 | 0 € | Se utilizan los equipos y dispositivos ya instalados en la empresa (punto de partida). |
+| **Software / licencias** | 1 | 0 € | Herramientas de gestión de red y monitorización (R06) ya disponibles o de código abierto. |
+| **Servicios / cloud** | 0 | 0 € | No se requiere cloud externo; la red es local/empresarial. |
+| **Red / comunicaciones** | 1 | 0 € | Infraestructura de red existente (cableado, switches, routers). |
+| **Otros** | 1 | 0 € | Sistema de backup (R03) utilizando almacenamiento existente o discos ya disponibles. |
+
+**Coste total estimado:** 0 € (Coste basado únicamente en horas de trabajo interno).
+
+## Necesidades de financiación o adquisición
+
+- **No se requiere financiación externa** para la ejecución del proyecto.
+- Se depende del **presupuesto de la empresa** (mencionado en dependencias externas) para cubrir posibles imprevistos o mantenimiento futuro, pero la implementación actual no genera costes de adquisición.
+- Se necesita acceso a los **planos de la red** y a las **versiones de los sistemas operativos** para validar la compatibilidad.
+
+## Conclusión de viabilidad
+
+**VIABLE.**
+
+**Justificación:**
+El proyecto es **técnicamente viable** porque se parte de una infraestructura ya instalada y los requisitos (R01-R08) son configuraciones lógicas y de seguridad sobre sistemas existentes. Es **económicamente viable** al no requerir inversión en hardware o software nuevo, minimizando el coste al tiempo de trabajo del personal. Es **operativamente viable** porque mejora la seguridad y el mantenimiento sin interrumpir el servicio (gracias a la alta disponibilidad y monitorización). Las únicas condiciones son contar con el tiempo suficiente y la documentación de red necesaria para no afectar a los servicios en producción.
