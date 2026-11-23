@@ -15,14 +15,3 @@ Integrantes del grupo:
 Idea:
 
 	-Infraestructura segura para una empresa.
-H1:
-
-	-El cliente al que se dirije es alguna empresa que necesite mas seguridad en cuanto
-		la informacion transmitida mediante red.
-	
-	-Los usuarios afectos serian aquellas que utilizan los servidores de esa empresa.
-		O incluso los mismos trabajadores de esa misma empresa.
-	
--Impacto  							
-H2:
-
