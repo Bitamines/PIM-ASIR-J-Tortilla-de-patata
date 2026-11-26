@@ -1,16 +1,16 @@
-|Necesidad| Eliminar el riesgo de parada total del negocio y pérdida irreversible de datos, profesionalizando una infraestructura obsoleta y vulnerable.
+Necesidad: Eliminar el riesgo de parada total del negocio y pérdida irreversible de datos.
 
 |Requisitos clave|
 
-|Continuidad| Eliminar el servidor único sin redundancia.
+- Continuidad: Eliminar el servidor único sin tolerancia a fallos.
 
-|Backups seguros| Aplicar regla 3-2-1 (copias automáticas, externas/inmutables y sin depender de un USB).
+- Backups seguros: Aplicar copias automáticas, externas/inmutables y sin depender de un USB.
 
-|Seguridad| Unificar el acceso remoto con una sola herramienta y doble factor (MFA).
+- Seguridad: Unificar el acceso remoto con una sola herramienta y doble factor.
 
-|Conectividad| Enlace estable y cifrado entre las 2 sedes.
+- Conectividad: Enlace estable y cifrado entre las 2 sedes.
 
-|Control| Inventario actualizado y monitorización con alertas tempranas.
+- Control: Inventario actualizado y monitorización con alertas tempranas.
 
 |Criterio       |        A. 100% On-Premise                    |            B. Híbrida                                     |             C. 100% Cloud|                          |
 |En qué consiste|	Servidores redundantes en oficina + red local|	Servidor local moderno + backup y servicios clave en nube|	Todo en la nube (sin servidores físicos en oficina)|
@@ -18,12 +18,12 @@
 |Si cae Internet|	La sede principal sigue trabajando           |	El trabajo local sigue operativo                         |	Se detiene toda la empresa                         |
 |Mantenimiento  |	Alto                                         |	Medio                                                    |	Bajo                                               |
 
-|Preferencia| Modelo B (Modelo Híbrido). Para 35 personas es la opción más rentable y segura porque protege los datos al momento en la nube y mantiene la velocidad local en oficina sin elevar el gasto mensual.
+- Preferencia: Modelo B (Modelo Híbrido). Para 35 personas es la opción más rentable y segura porque protege los datos al momento en la nube y mantiene la velocidad local en oficina sin elevar el gasto mensual.
 
 |Inconvenientes a gestionar|
 
-|Gestión dual (local + nube)| Requiere dejar bien documentada la arquitectura desde el inicio.
+- Gestión dual (local + nube): Requiere dejar bien documentada la arquitectura desde el inicio.
 
-|Resistencia al cambio| Los usuarios deberán adaptarse a un único acceso remoto con MFA.
+- Resistencia al cambio: Los usuarios deberán adaptarse a un único acceso remoto con MFA.
 
-|Gasto fijo mensual| Exige asumir cuotas recurrentes de nube y licencias.
+- Gasto fijo mensual: Exige asumir cuotas recurrentes de nube y licencias.
