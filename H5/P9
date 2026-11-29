@@ -1,1 +1,103 @@
-
+Proyecto: Infraestructura segura para Global Services & Consulting, S.L. (pyme de consultoría, asesoría fiscal y legal).
+Objetivo de la arquitectura: mejorar la seguridad de la red, proteger los datos, asegurar la continuidad del negocio y permitir el
+acceso remoto y la comunicación segura entre sedes.
+Base documental: A2 y plantillas P1–P8 del repositorio del equipo. El repositorio todavía no contiene un diagrama P9 terminado: la carpeta
+Diagrams y el archivo H5/P9 están vacíos.
+1. Componentes, función y justificación
+Componente Función Tecnología / opción Justificación
+Router y conexión entre
+sedes
+Proporcionar conectividad a Internet
+y comunicación entre las dos sedes.
+Router de la operadora y enlace entre
+sedes; tecnología concreta pendiente de
+validar.
+La empresa tiene dos sedes y las conexiones
+actuales son antiguas y están poco
+documentadas. Se debe asegurar un enlace
+estable y cifrado.
+Firewall perimetral Filtrar el tráfico entrante y saliente y
+bloquear conexiones no
+autorizadas.
+Firewall dedicado o solución software;
+pfSense aparece como referencia de
+herramienta, pero no consta como
+elección definitiva.
+Responde al requisito R01 y reduce el riesgo de
+ataques externos y accesos indebidos.
+Switches gestionables y
+VLAN
+Separar el tráfico por departamentos
+y aislar sistemas críticos, empleados
+e invitados/servidores.
+Switches gestionables compatibles con
+VLAN 802.1Q; número y distribución
+pendientes.
+Responde a R04 y evita que una incidencia en un
+equipo afecte a toda la red. Hay que comprobar
+los switches existentes.
+Servidor local Mantener los servicios y recursos
+internos de la empresa y reducir la
+dependencia de servicios externos.
+Servidor local moderno; virtualización
+prevista como posibilidad, sin hipervisor
+definido.
+La alternativa híbrida elegida en P7 mantiene el
+trabajo local y mejora la continuidad frente al
+servidor físico antiguo sin redundancia.
+Copias de seguridad Realizar copias automáticas y
+permitir recuperar información tras
+fallos o ransomware.
+Estrategia 3-2-1; almacenamiento
+externo y/o nube con copia protegida.
+Herramienta y destino por decidir.
+Es una prioridad crítica del proyecto. Las copias
+actuales en un USB conectado no ofrecen
+protección suficiente. Deben probarse las
+restauraciones.
+Acceso remoto y VPN Permitir que los trabajadores y las
+sedes se conecten de forma segura
+mediante comunicaciones cifradas.
+VPN con autenticación multifactor (MFA).
+WireGuard se cita como opción de
+referencia, no como decisión cerrada.
+Responde a R05 y a la necesidad de sustituir
+herramientas de acceso remoto distintas y poco
+seguras.
+Usuarios, permisos y
+monitorización
+Centralizar identidades y permisos,
+y consultar el estado de servidores y
+dispositivos.
+Servicio de directorio/gestión de
+identidades y herramienta de
+monitorización; productos pendientes.
+Aplica el principio de mínimo privilegio, facilita la
+administración y permite detectar incidencias. R02
+y R06.
+Nota: El proyecto también contempla mantener los equipos actualizados (R08), alta disponibilidad (R07) y cifrado (R05). La solución debe aprovechar la
+infraestructura existente siempre que sea compatible y respetar el presupuesto de la pyme.
+Proyecto Intermodular · 1.º ASIR · Equipo Tortilla de patatas Página 2
+2. Flujos y relaciones principales
+Acceso desde Internet: Internet → router de la operadora → firewall → red interna segmentada en VLAN. El firewall controla qué
+comunicaciones pueden pasar entre redes y hacia Internet.
+Comunicación interna: los equipos de cada departamento se conectan a los switches gestionables y quedan dentro de su VLAN. El
+acceso a servidores y recursos compartidos se permite según los permisos de cada usuario y las reglas del firewall.
+Acceso remoto: trabajador remoto → conexión VPN cifrada → firewall de la empresa → recursos internos autorizados. Se prevé
+autenticación multifactor para reforzar la identidad del usuario.
+Comunicación entre sedes: sede 1 ↔ enlace cifrado/VPN ↔ sede 2. El enlace debe permitir únicamente el tráfico necesario para el
+trabajo y los servicios compartidos.
+Copias de seguridad: servidor y datos importantes → proceso automático de backup → al menos dos medios/destinos adicionales,
+uno separado del entorno principal. Se realizarán pruebas de restauración para comprobar que las copias son válidas.
+Administración y supervisión: administrador → sistema centralizado de usuarios y permisos. Los servidores y dispositivos envían
+información a la herramienta de monitorización para consultar su estado.
+3. Decisiones pendientes de validar
+Decisión Qué falta por confirmar
+Infraestructura de red Modelos de router y switches; compatibilidad real con VLAN y posibilidad de enlace seguro entre sedes.
+Firewall Si se utilizará pfSense u otra solución, y si se desplegará en equipo dedicado o virtualizado.
+VPN y MFA Tecnología VPN definitiva (WireGuard es una opción mencionada), método MFA y configuración entre sedes y usuarios
+remotos.
+Servidor y virtualización Hardware disponible, hipervisor, servicios que se alojarán localmente y mecanismos de alta disponibilidad.
+Backups y nube Destino externo, proveedor si se usa nube, retención, cifrado, inmutabilidad y calendario de copias/restauraciones.
+VLAN y direccionamiento Número definitivo de VLAN, subredes, rangos IP, reglas de comunicación y asignación por departamentos.
+Directorio y monitorización Producto concreto para gestionar identidades/permisos y herramienta para supervisar los dispositivos.
